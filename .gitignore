@@ -1,0 +1,20 @@
+# Build output (Apache Ant)
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+
+# NetBeans machine-specific settings
+/nbproject/private/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+
+# Compiled Java files and logs
+*.class
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
